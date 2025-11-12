@@ -1,0 +1,10 @@
+<%- include("partials/header", { username }) %>
+
+<main>
+  <h1>My Profile</h1>
+  <p>Hello <strong><%= username %></strong> 👋</p>
+  <p>You are now logged in.</p>
+  <p><a href="/logout">Logout</a></p>
+</main>
+
+<%- include("partials/footer") %>

@@ -1,0 +1,13 @@
+<%- include("partials/header", { username }) %>
+
+<main>
+  <h1>Welcome <%= username ? username : "Guest" %>!</h1>
+  <p>This is your homepage.</p>
+  <% if (!username) { %>
+    <p>Please <a href="/login">log in</a> to access your profile.</p>
+  <% } else { %>
+    <p>Go to your <a href="/profile">Profile</a>.</p>
+  <% } %>
+</main>
+
+<%- include("partials/footer") %>
